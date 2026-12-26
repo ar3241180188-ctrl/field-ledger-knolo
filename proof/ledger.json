@@ -1,0 +1,106 @@
+{
+  "decisions": [
+    {
+      "record": 1,
+      "id": "SW-01",
+      "rule": "COUNT",
+      "source": "rules/count.md",
+      "bundle": "proof/count.json",
+      "objectId": "sha256-89bec0cf87938f25130589e8e97d2e96e37096861109bdc124e0204dc191d554",
+      "bundleSha256": "sha256-a975b0fe527ceca1a1de12c6b4e24c8c06e2c3ae71e1733b236a189f90be7751"
+    },
+    {
+      "record": 2,
+      "id": "SW-02",
+      "rule": "ZERO",
+      "source": "rules/zero.md",
+      "bundle": "proof/zero.json",
+      "objectId": "sha256-b8f6e2bd0b8f3c1457a174de349b057728863ea98a4c61b18894d27cb4c4c188",
+      "bundleSha256": "sha256-3bc82a7379a2c85e570e534c79c09f90adb82be5ac781dfc28ff7cab041d6a31"
+    },
+    {
+      "record": 3,
+      "id": "SW-03",
+      "rule": "SKIPPED",
+      "source": "rules/skipped.md",
+      "bundle": "proof/skipped.json",
+      "objectId": "sha256-4f19c259a92b784d9f33ce0be13b2eb1e192651942c94d2fd6e0148d4546e07e",
+      "bundleSha256": "sha256-d254b4c03565a6ce483a1834184829154a21e8d50148ceaa47d0caa495a6b7ad"
+    },
+    {
+      "record": 4,
+      "id": "SW-04",
+      "rule": "MISSING",
+      "source": "rules/missing.md",
+      "bundle": "proof/missing.json",
+      "objectId": "sha256-399b569a708943f57a0eed56384d6f96c6952f6e13682197f3fb1b92eb47185e",
+      "bundleSha256": "sha256-2b814a7c451612364fb2c148c714066d71d728dd39af785e3e3781544392297e"
+    },
+    {
+      "record": 5,
+      "id": "SW-05",
+      "rule": "PARTIAL",
+      "source": "rules/partial.md",
+      "bundle": "proof/partial.json",
+      "objectId": "sha256-afe6bfa99f6e87066d5b6d8965101c6fa91ed83fd75e0476f4faf6e0652aa611",
+      "bundleSha256": "sha256-87f81d70b3ff4f2c1e78ec683564c3d3d5be867a185c24b217033938ad0b70da"
+    },
+    {
+      "record": 6,
+      "id": "SW-06",
+      "rule": "CONFLICT",
+      "source": "rules/conflict.md",
+      "bundle": "proof/conflict.json",
+      "objectId": "sha256-abc0eb9f041ac036291216d8a61c9b34773b62154a8b308b002bbb0853d712bf",
+      "bundleSha256": "sha256-de567cdd1a3ea108fdfad79c75840a92a330fc073e3abdcf0f4014faa55ef50e"
+    },
+    {
+      "record": 7,
+      "id": "SW-07",
+      "rule": "DUPLICATE",
+      "source": "rules/duplicate.md",
+      "bundle": "proof/duplicate.json",
+      "objectId": "sha256-c384d144b45e80ea7b1443fcb11a7c6228bba86f94924a3a9b06858bf038de68",
+      "bundleSha256": "sha256-110e70f4385fec2653cf8a54fcda4a897e19d475c9677805e4359899c069c600"
+    },
+    {
+      "record": 8,
+      "id": "SW-07",
+      "rule": "DUPLICATE",
+      "source": "rules/duplicate.md",
+      "bundle": "proof/duplicate.json",
+      "objectId": "sha256-c384d144b45e80ea7b1443fcb11a7c6228bba86f94924a3a9b06858bf038de68",
+      "bundleSha256": "sha256-110e70f4385fec2653cf8a54fcda4a897e19d475c9677805e4359899c069c600"
+    },
+    {
+      "record": 9,
+      "id": "SW-08",
+      "rule": "COUNT",
+      "source": "rules/count.md",
+      "bundle": "proof/count.json",
+      "objectId": "sha256-89bec0cf87938f25130589e8e97d2e96e37096861109bdc124e0204dc191d554",
+      "bundleSha256": "sha256-a975b0fe527ceca1a1de12c6b4e24c8c06e2c3ae71e1733b236a189f90be7751"
+    },
+    {
+      "record": 10,
+      "id": "SW-09",
+      "rule": "INVALID",
+      "source": "rules/invalid.md",
+      "bundle": "proof/invalid.json",
+      "objectId": "sha256-0e57c571e8eb5ae65682ab6dcf20bfdc6047fbe926e8ec58316d44fcdb5e1c57",
+      "bundleSha256": "sha256-88c2d7fb0a9533c973d4d2887e30ca5711261b152e2ff135b2f6fee2549978ce"
+    },
+    {
+      "record": 11,
+      "id": "SW-10",
+      "rule": "CONFLICT",
+      "source": "rules/conflict.md",
+      "bundle": "proof/conflict.json",
+      "objectId": "sha256-abc0eb9f041ac036291216d8a61c9b34773b62154a8b308b002bbb0853d712bf",
+      "bundleSha256": "sha256-de567cdd1a3ea108fdfad79c75840a92a330fc073e3abdcf0f4014faa55ef50e"
+    }
+  ],
+  "totalMinutes": 90,
+  "totalEvents": 6,
+  "rate": 4
+}

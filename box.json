@@ -1,0 +1,13 @@
+{
+  "output": ".build",
+  "grokHome": ".",
+  "agentId": "box",
+  "sessionId": "field-ledger",
+  "autoRebuild": false,
+  "scopes": {
+    "files": { "roots": ["rules"] },
+    "skills": { "roots": [] },
+    "memory": { "roots": [] },
+    "transcripts": { "roots": [] }
+  }
+}
